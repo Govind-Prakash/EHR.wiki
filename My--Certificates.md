@@ -1,1 +1,2 @@
-<iframe src="https://github.com/Govind-Prakash/Govind-Prakash/blob/36930488c23fe12ece69bfed94c92612b644f58e/Wiki-Files/EHR/Research_GDPR_and_confidentiality_modules.pdf" width="100%" height="600px"></iframe>
+[Certificate Pic](https://github.com/Govind-Prakash/Govind-Prakash/blob/main/Wiki-Files/EHR/Research_GDPR_and_confidentiality_modules_page-0001.jpg?raw=true)
+<a href="youtube.com">Download PDF</a>
